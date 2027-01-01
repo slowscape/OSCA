@@ -34,7 +34,7 @@ int _nc_has_mouse(void);
 
 #define staticni ORCA_NOINLINE static
 
-#define OSCA_VERSION "0.1.0"
+#define OSCA_VERSION "0.1.1"
 
 staticni void usage(void) { // clang-format off
 fprintf(stderr,
