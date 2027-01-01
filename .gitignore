@@ -1,0 +1,11 @@
+# Build output
+build/
+
+# Local checkouts of upstream ORCA projects
+REFERENCE/
+
+# Local tool settings
+.claude/
+
+# Recordings
+*.wav
