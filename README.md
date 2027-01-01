@@ -92,14 +92,8 @@ make linux      # build/linux/osca
 make windows    # build/windows/osca.exe
 ```
 
-Then run it with a patch:
-
-```
-build/linux/osca examples/generative_jam.osca
-```
-
 macOS hasn't been tried yet. Design notes are in [docs](docs).
 
 ## Thanks
 
-To [Hundred Rabbits](https://100r.co) for ORCA, and to the authors of Orca-c, [Soundpipe](https://github.com/PaulBatchelor/Soundpipe), [miniaudio](https://github.com/mackron/miniaudio), [PortMidi](https://github.com/PortMidi/portmidi) and [PDCurses](https://github.com/wmcbrine/PDCurses). Orca-c's MIT licence is in [thirdparty/ORCA-C-LICENSE.md](thirdparty/ORCA-C-LICENSE.md), and the other libraries' licences are in their own folders in [thirdparty](thirdparty).
+To [Hundred Rabbits](https://100r.co) for ORCA, [Soundpipe](https://github.com/PaulBatchelor/Soundpipe), [miniaudio](https://github.com/mackron/miniaudio), [PortMidi](https://github.com/PortMidi/portmidi) and [PDCurses](https://github.com/wmcbrine/PDCurses). Orca-c's MIT licence is in [thirdparty/ORCA-C-LICENSE.md](thirdparty/ORCA-C-LICENSE.md), and the other libraries' licences are in their own folders in [thirdparty](thirdparty).
