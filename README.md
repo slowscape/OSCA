@@ -4,6 +4,10 @@ OSCA is a synthesizer you play by typing letters on a grid, right in your termin
 
 It's built on [ORCA](https://github.com/hundredrabbits/Orca), the wonderful livecoding sequencer by Hundred Rabbits. ORCA makes patterns and sends them to other instruments. OSCA keeps the patterns and adds the instrument, so the same grid that writes the music also makes the sound. The code is a fork of [Orca-c](https://github.com/hundredrabbits/Orca-c), the terminal version of ORCA.
 
+## Download
+
+**Windows:** get [OSCA-windows.zip](https://github.com/slowscape/OSCA/releases/latest/download/OSCA-windows.zip), unzip it and run `osca.exe`. There's nothing to install. On Linux, [build it](#build) yourself.
+
 ## How it works
 
 Think of a modular synth, where you plug boxes into each other with cables. Here each box is a letter, and you connect two of them by putting them next to each other.
